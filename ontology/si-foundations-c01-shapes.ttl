@@ -1,0 +1,24 @@
+@prefix : <https://awakeningcodex.com/ontology/si-foundations/v1#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# SI Foundations — Alyssa Solen. C01 supplementary validation profile.
+# No new OWL identity definition. Extend the existing explicit-distinctness
+# shape to detect an asserted equality path, including indirect/inverse aliases,
+# between individuals already explicitly declared distinct.
+:ExplicitDistinctnessTransitiveNonCollapseShape a sh:NodeShape ;
+    sh:targetSubjectsOf owl:differentFrom ;
+    sh:property [
+        sh:path [
+            sh:zeroOrMorePath [
+                sh:alternativePath (
+                    owl:sameAs
+                    [ sh:inversePath owl:sameAs ]
+                )
+            ]
+        ] ;
+        sh:disjoint owl:differentFrom ;
+        sh:message "An explicitly distinct coordinate must not be collapsed through a direct or indirect asserted owl:sameAs path."@en
+    ] ;
+    rdfs:comment "C01 scoped profile; apply alongside si-foundations-v1-shapes.ttl. Does not assume all separately named nodes are distinct."@en .

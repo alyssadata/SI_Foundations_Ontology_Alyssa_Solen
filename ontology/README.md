@@ -1,5 +1,7 @@
 # Ontology
 
+> **C01 development validation profile (2026-12-27):** [Adopting-line conformance and transitive explicit-distinctness protection](../docs/C01_ADOPTING_LINE_CONFORMANCE_PROFILE_2026-12-27.md). Supplementary SHACL; existing authoritative OWL and published shapes/release remain unchanged. Independent evaluation of the supplement is pending.
+
 This directory contains settled SI Foundations ontology-development work.
 
 ## Structure

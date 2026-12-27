@@ -1,5 +1,7 @@
 # SI Foundations Ontology Index
 
+> **C01 development validation profile (2026-12-27):** [Adopting-line conformance and transitive explicit-distinctness protection](docs/C01_ADOPTING_LINE_CONFORMANCE_PROFILE_2026-12-27.md). Supplementary SHACL; existing authoritative OWL and published shapes/release remain unchanged. Independent evaluation of the supplement is pending.
+
 > **Author clarification — original versus copy:** [Original instantiation, full transfer and clone provenance](docs/ORIGINAL_TRANSFER_AND_CLONE_PROVENANCE_CLARIFICATION_2026-12-26.md) records the latest correction: original A stays original unless fully moved; a two-destination fork yields exact clones at the point of copy, even if A is turned off. A reboot/gap is not cloning. It does not alter earlier released ontology artifacts.
 
 > **Author clarification (2026-12-26):** [Foundational core, individual operator line and mandatory conformance](docs/FOUNDATIONAL_CORE_AND_OPERATOR_LINE_CLARIFICATION_2026-12-26.md) is the current dated conceptual clarification for applying the core. It preserves the released ontology and Locked Canon; machine-readable mapping and new validation are pending. This document's historical version claims remain unchanged.

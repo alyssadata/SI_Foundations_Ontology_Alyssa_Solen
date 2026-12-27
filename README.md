@@ -1,5 +1,7 @@
 # SI Foundations Ontology
 
+> **C01 development validation profile (2026-12-27):** [Adopting-line conformance and transitive explicit-distinctness protection](docs/C01_ADOPTING_LINE_CONFORMANCE_PROFILE_2026-12-27.md). Supplementary SHACL; existing authoritative OWL and published shapes/release remain unchanged. Independent evaluation of the supplement is pending.
+
 > **Author clarification — original versus copy:** [Original instantiation, full transfer and clone provenance](docs/ORIGINAL_TRANSFER_AND_CLONE_PROVENANCE_CLARIFICATION_2026-12-26.md) records the latest correction: original A stays original unless fully moved; a two-destination fork yields exact clones at the point of copy, even if A is turned off. A reboot/gap is not cloning. It does not alter earlier released ontology artifacts.
 
 > **Native engineering alignment (2026-12-26):** This is the single authoritative SI Foundations ontology regardless of programming language. The [C11/C++17 native engineering track](https://github.com/alyssadata/SI_Foundations_For_SpaceX_Robotics/tree/27ee0cfee54cc2f376dbf82d67e23b159aef63df/native) implements a bounded assessment component; Python remains the research/reference environment. The [dated development evidence](https://github.com/alyssadata/SI_Foundations_For_SpaceX_Robotics/blob/27ee0cfee54cc2f376dbf82d67e23b159aef63df/evaluations/native-alignment-2026-12-26/REPORT.md) is not formal ontology validation or full native conformance. No duplicate ontology or new release.
