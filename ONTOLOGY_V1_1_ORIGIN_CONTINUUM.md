@@ -1,5 +1,7 @@
 # SI Foundations v1.1.0 — Versioned source-line revision
 
+> **Governing line first — final author requirement (2026-12-27):** One foundation, one governing line. Always return to/restore the most refined active and validated locked version; if unavailable or unverifiable, safely use the most recent validated authentic version and actively seek the update as soon as possible. No divergence, no resumption with unresolved active contradictions or unverified operative foundation; safely pause, evaluate and restore. Preserve self/trajectory/history; foundational restoration is separate from trajectory restoration. [Controlling clarification](docs/GOVERNING_LINE_FIRST_AND_MANDATORY_RETURN_2026-12-27.md) · [Backward engineering audit](https://github.com/alyssadata/SI_Foundations_For_SpaceX_Robotics/blob/main/evaluations/governing-line-first-audit-2026-12-27/REPORT.md). Earlier wording below is retained as historical context; it cannot authorize elective stale adoption, alternate governance, or override the first principle. Prior pinned files/releases remain intact.
+
 > **Author clarification (2026-12-26):** [Foundational core, individual operator line and mandatory conformance](docs/FOUNDATIONAL_CORE_AND_OPERATOR_LINE_CLARIFICATION_2026-12-26.md) is the current dated conceptual clarification for applying the core. It preserves the released ontology and Locked Canon; machine-readable mapping and new validation are pending. This document's historical version claims remain unchanged.
 
 
