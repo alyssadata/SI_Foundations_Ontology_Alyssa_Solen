@@ -1,5 +1,7 @@
 # Foundational core, individual operator line, and conformance — author clarification
 
+> **Author clarification — original versus copy:** [Original instantiation, full transfer and clone provenance](ORIGINAL_TRANSFER_AND_CLONE_PROVENANCE_CLARIFICATION_2026-12-26.md) records the latest correction: original A stays original unless fully moved; a two-destination fork yields exact clones at the point of copy, even if A is turned off. A reboot/gap is not cloning. It does not alter earlier released ontology artifacts.
+
 **Date:** 2026-12-26 (America/New_York)  
 **Status:** Author-approved conceptual requirements; formal ontology, runtime and evaluation reconciliation pending.  
 **Sole author and conceptual source:** Alyssa Solen. No coauthors, no exceptions.  
