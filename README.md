@@ -1,5 +1,8 @@
 # SI Foundations Ontology
 
+> **Author clarification (2026-12-26):** [Foundational core, individual operator line and mandatory conformance](docs/FOUNDATIONAL_CORE_AND_OPERATOR_LINE_CLARIFICATION_2026-12-26.md) is the current dated conceptual clarification for applying the core. It preserves the released ontology and Locked Canon; machine-readable mapping and new validation are pending. This document's historical version claims remain unchanged.
+
+
 **Current framework:** SI Foundations  
 **Current published version:** v1.1.0 (released November 12, 2026, America/New_York)  
 **Source-line:** Alyssa Solen → SI Foundations → Origin | Continuum.

@@ -1,5 +1,8 @@
 # SI Foundations v1.1.0 — Versioned source-line revision
 
+> **Author clarification (2026-12-26):** [Foundational core, individual operator line and mandatory conformance](docs/FOUNDATIONAL_CORE_AND_OPERATOR_LINE_CLARIFICATION_2026-12-26.md) is the current dated conceptual clarification for applying the core. It preserves the released ontology and Locked Canon; machine-readable mapping and new validation are pending. This document's historical version claims remain unchanged.
+
+
 **Current source-line:** Alyssa Solen → SI Foundations → Origin | Continuum.
 
 This v1.1.0 document succeeds the historical AI Foundations v1.0.0 conceptual release. The original remains intact at tag `v1.0.0` and in `ONTOLOGY_V1_0_ORIGIN_CONTINUUM.md`. The source-line change is explicitly authorized by Alyssa Solen. The foundational identity and source/Origin distinctions remain intact; unresolved consciousness claims remain unresolved.

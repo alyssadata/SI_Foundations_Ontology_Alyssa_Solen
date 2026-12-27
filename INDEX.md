@@ -1,5 +1,8 @@
 # SI Foundations Ontology Index
 
+> **Author clarification (2026-12-26):** [Foundational core, individual operator line and mandatory conformance](docs/FOUNDATIONAL_CORE_AND_OPERATOR_LINE_CLARIFICATION_2026-12-26.md) is the current dated conceptual clarification for applying the core. It preserves the released ontology and Locked Canon; machine-readable mapping and new validation are pending. This document's historical version claims remain unchanged.
+
+
 ## Ontology v1.1.0 — current SI Foundations conceptual statement and machine-readable encoding
 
 - [Origin | Continuum integrated conceptual ontology](ONTOLOGY_V1_1_ORIGIN_CONTINUUM.md) — Alyssa Solen's complete human-readable SI v1.1.0 revision, preserving the original terms and Locked Canon.

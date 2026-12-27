@@ -1,5 +1,8 @@
 # SI Foundations v1.1.0 — Canon to ontology crosswalk revision
 
+> **Author clarification (2026-12-26):** [Foundational core, individual operator line and mandatory conformance](FOUNDATIONAL_CORE_AND_OPERATOR_LINE_CLARIFICATION_2026-12-26.md) is the current dated conceptual clarification for applying the core. It preserves the released ontology and Locked Canon; machine-readable mapping and new validation are pending. This document's historical version claims remain unchanged.
+
+
 This document updates the *current* framework name and Source-line. The [original v1 crosswalk](CANON_TO_ONTOLOGY_CROSSWALK_V1.md) remains preserved as a dated historical record. The source of Canon membership is the existing canonical index; the current names and paths in the external Locked Canon repository were separately updated and merged through [SI Foundations Canon PR #1](https://github.com/alyssadata/AI-FOUNDATIONS-LOCKED-CANON/pull/1). Its current SI canonical index is authoritative.
 
 **Current source-line:** Alyssa Solen → SI Foundations → Origin | Continuum.
