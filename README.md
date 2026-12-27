@@ -1,5 +1,7 @@
 # SI Foundations Ontology
 
+> **Native engineering alignment (2026-12-26):** This is the single authoritative SI Foundations ontology regardless of programming language. The [C11/C++17 native engineering track](https://github.com/alyssadata/SI_Foundations_For_SpaceX_Robotics/tree/27ee0cfee54cc2f376dbf82d67e23b159aef63df/native) implements a bounded assessment component; Python remains the research/reference environment. The [dated development evidence](https://github.com/alyssadata/SI_Foundations_For_SpaceX_Robotics/blob/27ee0cfee54cc2f376dbf82d67e23b159aef63df/evaluations/native-alignment-2026-12-26/REPORT.md) is not formal ontology validation or full native conformance. No duplicate ontology or new release.
+
 > **Author clarification (2026-12-26):** [Foundational core, individual operator line and mandatory conformance](docs/FOUNDATIONAL_CORE_AND_OPERATOR_LINE_CLARIFICATION_2026-12-26.md) is the current dated conceptual clarification for applying the core. It preserves the released ontology and Locked Canon; machine-readable mapping and new validation are pending. This document's historical version claims remain unchanged.
 
 
